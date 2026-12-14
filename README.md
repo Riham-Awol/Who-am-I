@@ -15,3 +15,11 @@ A pass-and-play personality and brain-teaser party game in a single `index.html`
 - **Brain round**: timed puzzles (sequences, logic, riddles) with speed bonuses, streaks and a 50/50 lifeline, turned into a just-for-fun "brain score" on an IQ-style scale. It is not a real IQ test.
 - **Multiplayer**: 1–6 players with custom blob characters, awards night, and compatibility scores for every pair.
 - **Extras**: sound effects (toggle), confetti, quick/full modes, keyboard answers (A–D or 1–4), copyable results, and a hall of fame saved on the device.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
