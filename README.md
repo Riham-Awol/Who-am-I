@@ -1,5 +1,14 @@
+<div align="center">
+
 # Who Am I? — The Mind Machine
 
+**Pass-and-play personality and brain-teaser party game in a single HTML file.**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white)
+
+</div>
+
+---
 A pass-and-play personality and brain-teaser party game in a single `index.html` (no build step). Open it in a browser.
 
 - **Personality round**: scenario questions score five traits (Curiosity, Discipline, Energy, Kindness, Calm) and give you an archetype, spirit animal, superpower, kryptonite and dream job.
